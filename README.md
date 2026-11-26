@@ -1,3 +1,6 @@
+## Por Johan Paez
+
+-------------------------
 # Hallazgos del modelo de pronóstico: Price_Equipo1 y Price_Equipo2. 
 
 ## 1. Resumen ejecutivo
