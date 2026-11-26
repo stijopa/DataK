@@ -57,9 +57,6 @@
 
 ### === Price_Equipo2 — Resumen mensual (86 días hábiles) ===
 
-
-*(Si también quieres incluir la de `Price_Equipo2` justo debajo en tu documento, puedes replicar exactamente la misma estructura con sus valores de septiembre a diciembre de 2023[cite: 1]).*
-
 | Mes | Dias_Habiles | Pronostico_Prom | Pronostico_Max | IC80_Inf_Prom | IC80_Sup_Prom | IC95_Inf_Prom | IC95_Sup_Prom |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | `2023-09` | 21 | 933.31 | 934.45 | 851.31 | 1,024.28 | 811.21 | 1,076.42 |
