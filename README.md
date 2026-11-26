@@ -25,7 +25,7 @@
 | **Frecuencia efectiva (moda en días)** | 1 |
 | **Días hábiles teóricos (Lun–Vie)** | 3,564 |
 | **Diferencia (festivos o huecos)** | 34 |
-| **Primeras 5 fechas faltantes** | `["2010-01-01", ...]` |
+
 - 
 
 ## 1. Resumen ejecutivo
