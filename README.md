@@ -27,7 +27,13 @@
 | **Diferencia (festivos o huecos)** | 34 |
 
 ## 1.2. Atipicos:
+### Atipicos Price_Equipo1
+
 <img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/7191e439-b6db-4d89-b2c2-08086659375a" />
+
+### Atipicos Price_Equipo2
+<img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/a6c679b6-ba0c-436c-98fc-a0752d89aa64" />
+
 
 
 ## 1. Resumen ejecutivo
