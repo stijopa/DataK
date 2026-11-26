@@ -43,6 +43,29 @@
 | **Price_Equipo2** | ARIMA | `2022-08-31` | 261 | 44.68 | 3,053.34 | 55.26 | 4.63 |
 | **Price_Equipo2** | ARIMAX | `2022-08-31` | 261 | 14.54 | 293.61 | 17.13 | 1.48 |
 
+## 3. Resultado modelo Arimax Equipo 1 y Equipo 2 con intervaloes de confianza
+
+### === Price_Equipo1 — Resumen mensual (86 días hábiles) ===
+
+| Mes | Dias_Habiles | Pronostico_Prom | Pronostico_Max | IC80_Inf_Prom | IC80_Sup_Prom | IC95_Inf_Prom | IC95_Sup_Prom |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `2023-09` | 21 | 452.08 | 453.53 | 410.79 | 498.09 | 390.66 | 524.55 |
+| `2023-10` | 22 | 450.70 | 451.08 | 377.59 | 538.13 | 343.87 | 591.16 |
+| `2023-11` | 22 | 450.36 | 450.44 | 357.56 | 567.34 | 316.47 | 641.16 |
+| `2023-12` | 21 | 450.29 | 450.30 | 342.67 | 591.77 | 296.56 | 683.90 |
+
+
+### === Price_Equipo2 — Resumen mensual (86 días hábiles) ===
+
+
+*(Si también quieres incluir la de `Price_Equipo2` justo debajo en tu documento, puedes replicar exactamente la misma estructura con sus valores de septiembre a diciembre de 2023[cite: 1]).*
+
+| Mes | Dias_Habiles | Pronostico_Prom | Pronostico_Max | IC80_Inf_Prom | IC80_Sup_Prom | IC95_Inf_Prom | IC95_Sup_Prom |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `2023-09` | 21 | 933.31 | 934.45 | 851.31 | 1,024.28 | 811.21 | 1,076.42 |
+| `2023-10` | 22 | 931.80 | 932.41 | 786.14 | 1,104.77 | 718.57 | 1,209.12 |
+| `2023-11` | 22 | 930.74 | 931.20 | 745.72 | 1,161.87 | 663.22 | 1,306.71 |
+| `2023-12` | 21 | 929.85 | 930.26 | 715.29 | 1,208.92 | 622.57 | 1,389.17 |
 
 ## 1. Resumen ejecutivo
 - **Hallazgo principal:** De acuerdo al enunciado. Se abordaron dos modelos de series de tiempo. El primero modelo un modelo Arima, que no tienen en cuenta las variables exogenas. Y un segundo ejercicio realizado con un modelo Arimax, el cual si contempla las varaibles exogenas.
