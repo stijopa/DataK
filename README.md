@@ -26,7 +26,9 @@
 | **Días hábiles teóricos (Lun–Vie)** | 3,564 |
 | **Diferencia (festivos o huecos)** | 34 |
 
-- 
+## 1.2. Atipicos:
+<img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/7191e439-b6db-4d89-b2c2-08086659375a" />
+
 
 ## 1. Resumen ejecutivo
 - **Hallazgo principal:** De acuerdo al enunciado. Se abordaron dos modelos de series de tiempo. El primero modelo un modelo Arima, que no tienen en cuenta las variables exogenas. Y un segundo ejercicio realizado con un modelo Arimax, el cual si contempla las varaibles exogenas.
