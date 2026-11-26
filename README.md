@@ -5,7 +5,7 @@
 
 
 
-## 2. Datos y preprocesamiento
+## 1. Datos y preprocesamiento
 - **Cobertura:** 3,530 registros diarios hábiles (`2010-01-04` a `2023-08-31`), frente a 3,564 días hábiles teóricos (34 días faltantes por festivos/sin cotización).
 
 | Serie | Nulos | Nulos (%) | Repetidos | Repetidos (%) | Out Z3 (%) | Out IQR (%) |
@@ -34,6 +34,14 @@
 ### Atipicos Price_Equipo2
 <img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/a6c679b6-ba0c-436c-98fc-a0752d89aa64" />
 
+## 2. Metricas Modelos Arima y Arimax
+
+| Serie | Modelo | Fecha Estimación | N Test | MAE | MSE | RMSE | MAPE (%) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Price_Equipo1** | ARIMA | `2022-08-31` | 261 | 27.43 | 1,195.19 | 34.57 | 5.54 |
+| **Price_Equipo1** | ARIMAX | `2022-08-31` | 261 | 7.88 | 82.71 | 9.09 | 1.63 |
+| **Price_Equipo2** | ARIMA | `2022-08-31` | 261 | 44.68 | 3,053.34 | 55.26 | 4.63 |
+| **Price_Equipo2** | ARIMAX | `2022-08-31` | 261 | 14.54 | 293.61 | 17.13 | 1.48 |
 
 
 ## 1. Resumen ejecutivo
