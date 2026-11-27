@@ -87,6 +87,10 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | **Price_Equipo2** | ARIMA  | 261 | 44.68 | 3,053.34 | 55.26 | 4.63 |
 | **Price_Equipo2** | ARIMAX  | 261 | 14.54 | 293.61 | 17.13 | 1.48 |
 
+**Conclusiones Metricas**
+* Se identifica que el modelo de Arimax, tiene mejores metricas.
+* Haber adicionado las variables `Price_X`, `Price_Y` y `Price_Z` presentaron un mejor efecto en las metricas del modelo.
+
 ### 3. Resultado modelo Arimax Equipo 1 y Equipo 2 con intervaloes de confianza
 
 ### === Price_Equipo1 — Resumen mensual (86 días hábiles) ===
