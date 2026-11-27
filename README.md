@@ -32,6 +32,37 @@
 ## 2. Modelo
 El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La primera la uso como base para tener el primer acercamiento. La segunda la uso para ver efecto de desempeño y valor agregado que se puede tener al usar las variables exogenas como `Price_X`, `Price_Y` y `Price_Z`
 
+### 2.1. Estacionalidad
+
+### Variación por mes (`Date`)
+
+| Mes | `Price_Equipo1` | `Price_Equipo2` |
+| :---: | ---: | ---: |
+| 1 | 0.125 | 0.067 |
+| 2 | 0.169 | 0.143 |
+| 3 | 0.102 | 0.024 |
+| 4 | 0.019 | 0.030 |
+| 5 | -0.101 | -0.078 |
+| 6 | -0.111 | -0.047 |
+| 7 | 0.114 | 0.101 |
+| 8 | -0.047 | 0.037 |
+| 9 | 0.001 | 0.021 |
+| 10 | -0.057 | 0.012 |
+| 11 | 0.104 | 0.022 |
+| 12 | 0.136 | 0.126 |
+
+### Variación por día de la semana
+
+| Día | `Price_Equipo1` | `Price_Equipo2` |
+| :--- | ---: | ---: |
+| Lunes (0) | 0.281 | -0.179 |
+| Martes (1) | -0.084 | 0.039 |
+| Miércoles (2) | 0.041 | 0.204 |
+| Jueves (3) | -0.011 | -0.051 |
+| Viernes (4) | -0.046 | 0.175 |
+
+** Conclusion estacionalidad** No ven picos grandes o bajos y ciclicos para detener una estacionalidad en los datos historicos.
+
 ### 2.2. Atipicos:
 ### Atipicos Price_Equipo1
 
