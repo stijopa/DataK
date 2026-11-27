@@ -123,6 +123,9 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 # Futuros ajustes o mejoras
 - Ampliar el analisis a mas proveedores, es decir, incorporar datos historicos de otros proveedores para realizar un comparativo de los precios.
 - Incluir los datos de las compras reales. Esto permitira en un futuro tener un valor real del error, y calibrar el modelo.
+- Recurrir a la nube para implementar la solucion.
+- Implementar MLops para realizar seguimiento a las metricas.
+- Realizar ingesta diaria o en su defecto un delta semanal.
 
 # Apreciaciones y comentarios del caso (opcional)
 
