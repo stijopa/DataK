@@ -71,6 +71,7 @@ El problema se abordara con dos modelos de series de tiempo. *Arima* y *Arimax*.
 ### Atipicos Price_Equipo2
 <img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/a6c679b6-ba0c-436c-98fc-a0752d89aa64" />
 
+**Conclusion Atipicos** Los valores atipicos no se eliminan, ya que son pocos, y pueden ser datos mal registrados. 
 ### 2.3. Metricas Modelos Arima y Arimax
 
 | Serie | Modelo | Fecha Estimación | N Test | MAE | MSE | RMSE | MAPE (%) |
