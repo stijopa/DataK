@@ -13,16 +13,16 @@
 
 | Serie | Nulos | Nulos (%) | Repetidos | Repetidos (%) |
 | :--- | ---: | ---: | ---: | ---: |
-| `Price_X` | 0 | 0.0% | 10 | 0.28% |
-| `Price_Y` | 0 | 0.0% | 1,959 | 55.50% |
-| `Price_Z` | 0 | 0.0% | 145 | 4.11% |
-| `Price_Equipo1` | 0 | 0.0% | 1 | 0.03% |
-| `Price_Equipo2` | 0 | 0.0% | 3 | 0.08% |
+| **Price_X** | 0 | 0.0% | 10 | 0.28% |
+| **Price_Y** | 0 | 0.0% | 1,959 | 55.50% |
+| **Price_Z** | 0 | 0.0% | 145 | 4.11% |
+| **Price_Equipo1** | 0 | 0.0% | 1 | 0.03% |
+| **Price_Equipo2** | 0 | 0.0% | 3 | 0.08% |
 
 
 | Métrica | Valor |
 | :--- | :--- |
-| `Fecha inicial` | 2010-01-04 |
+| **Fecha inicial** | 2010-01-04 |
 | **Fecha final** | 2023-08-31 |
 | **Total registros** | 3,530 |
 | **Frecuencia efectiva (moda en días)** | 1 |
