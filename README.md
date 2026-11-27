@@ -29,6 +29,9 @@
 | **Días hábiles teóricos (Lun–Vie)** | 3,564 |
 | **Diferencia (festivos o huecos)** | 34 |
 
+## Modelo
+El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La primera la uso como base para tener el primer acercamiento. La segunda la uso para ver efecto de desempeño y valor agregado que se puede tener al usar las variables exogenas como `Price_X`, `Price_Y` y `Price_Z`
+
 ## 1.2. Atipicos:
 ### Atipicos Price_Equipo1
 
