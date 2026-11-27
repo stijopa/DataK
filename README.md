@@ -27,7 +27,7 @@
 | **Diferencia (festivos o huecos)** | 34 |
 
 ## 2. MODELADO
-El problema se abordara con dos modelos de series de tiempo. *Arima* y *Arimax*. La primera la uso como base para tener el primer acercamiento. La segunda la uso para ver efecto de desempeño y valor agregado que se puede tener al usar las variables exogenas como `Price_X`, `Price_Y` y `Price_Z`
+El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. El primero lo uso como base, para tener el primer acercamiento en los valores que genera el modelo. El segundo modelo lo uso para ver el efecto de las variables exogenas materiales de contrucción (`Price_X`, `Price_Y` y `Price_Z`) que pueden afectar el valor del equipo. 
 
 ### 2.1. ESTACIONALIDAD
 
@@ -58,7 +58,7 @@ El problema se abordara con dos modelos de series de tiempo. *Arima* y *Arimax*.
 | Jueves (3) | -0.011 | -0.051 |
 | Viernes (4) | -0.046 | 0.175 |
 
-**Conclusion estacionalidad** No ven picos grandes o bajos y ciclicos para detener una estacionalidad en los datos historicos.
+**Conclusion estacionalidad** En los datos de la serie no se observan picos pronunciados ni comportamientos cíclicos recurrentes que evidencien un patrón estacional.
 
 ### 2.2. ATIPICOS:
 ### Atipicos Price_Equipo1 - Arima
@@ -76,8 +76,8 @@ El problema se abordara con dos modelos de series de tiempo. *Arima* y *Arimax*.
 
 **Conclusion Atipicos** 
 * Los valores atipicos no se eliminan, ya que son pocos, y pueden ser datos mal registrados.
-* En el modelo Arimax no se evidencian valores atipicos
-  
+* En el modelo *Arimax* no se evidencian valores atipicos al usar ese modelo, ya que los valores de los residuos estandarizados permanecen desde lo limites.
+
 ### 2.3. Metricas Modelos Arima y Arimax
 
 | Serie | Modelo | Fecha Estimación | N Test | MAE | MSE | RMSE | MAPE (%) |
