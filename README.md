@@ -80,12 +80,12 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 
 ### 2.3. Metricas Modelos Arima y Arimax
 
-| Serie | Modelo | Fecha Estimación | N Test | MAE | MSE | RMSE | MAPE (%) |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Price_Equipo1** | ARIMA | `2022-08-31` | 261 | 27.43 | 1,195.19 | 34.57 | 5.54 |
-| **Price_Equipo1** | ARIMAX | `2022-08-31` | 261 | 7.88 | 82.71 | 9.09 | 1.63 |
-| **Price_Equipo2** | ARIMA | `2022-08-31` | 261 | 44.68 | 3,053.34 | 55.26 | 4.63 |
-| **Price_Equipo2** | ARIMAX | `2022-08-31` | 261 | 14.54 | 293.61 | 17.13 | 1.48 |
+| Serie | Modelo | N Test | MAE | MSE | RMSE | MAPE (%) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Price_Equipo1** | ARIMA  | 261 | 27.43 | 1,195.19 | 34.57 | 5.54 |
+| **Price_Equipo1** | ARIMAX  | 261 | 7.88 | 82.71 | 9.09 | 1.63 |
+| **Price_Equipo2** | ARIMA  | 261 | 44.68 | 3,053.34 | 55.26 | 4.63 |
+| **Price_Equipo2** | ARIMAX  | 261 | 14.54 | 293.61 | 17.13 | 1.48 |
 
 ### 3. Resultado modelo Arimax Equipo 1 y Equipo 2 con intervaloes de confianza
 
