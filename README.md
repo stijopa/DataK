@@ -6,15 +6,15 @@
 ## *1. Explicacion del caso: Price_Equipo1 y Price_Equipo2.*
 El cliente necesita resolver el problema de pérdidas financieras y sobrecostos al adquirir ciertos equipos, ya que no cuenta con un método práctico y riguroso para realizar una planeación financiera o ejercicios presupuestales confiables, lo que lleva a trabajar con estimaciones alejadas de la realidad. 
 
-# *Supuestos:*
-Existe un indicio de que los precios de ciertos materiales pueden influir en el costo de adquisición de los equipos. Dato esto, se realizá el análisis  de forma comparativa (con y sin estos componentes) con el fin de contar con mayor evidencia al evaluar el desempeño de los modelos.
+## *Supuestos:*
+Existe un indicio de que los precios de ciertos materiales pueden influir en el costo de adquisición de los equipos. Dado esto, se realizá el análisis  de forma comparativa (con y sin estos componentes `X`, `Y` y `Z`) con el objetivo de contar con mayor evidencia al evaluar el desempeño de los modelos.
 
-# *Formas para resolver el caso y la opción tomada en esta prueba*
-El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. El primero lo uso como base, para tener el primer acercamiento en los valores que genera el modelo sin inclir las variables exogenas (precios de materiales). El segundo modelo lo uso para ver el efecto de las variables exogenas materiales de contrucción (`Price_X`, `Price_Y` y `Price_Z`) que pueden afectar el valor del equipo. 
+## *Formas para resolver el caso y la opción tomada en esta prueba*
+El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. El primero lo uso como base, para tener el primer acercamiento en los valores que genera el modelo sin inclir las variables (precios de materiales `X`, `Y` y `Z`). El segundo modelo lo uso para ver el efecto de los  materiales de contrucción (`Price_X`, `Price_Y` y `Price_Z`) que pueden afectar o no el valor del equipo.
 
+A continuación, presento unos items que desarrolle para llegar a mis conclusiones
 
-
-### 1.1. Datos y preprocesamiento
+### a. Datos y preprocesamiento
 - **Cobertura:** 3,530 registros diarios hábiles (`2010-01-04` a `2023-08-31`), frente a 3,564 días hábiles teóricos (34 días faltantes por festivos/sin cotización).
 
 | Serie | Nulos | Nulos (%) | Repetidos | Repetidos (%) |
@@ -35,10 +35,10 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | **Días hábiles teóricos (Lun–Vie)** | 3,564 |
 | **Diferencia (festivos o huecos)** | 34 |
 
-## 2. MODELADO
+### b. MODELADO
 El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. El primero lo uso como base, para tener el primer acercamiento en los valores que genera el modelo. El segundo modelo lo uso para ver el efecto de las variables exogenas materiales de contrucción (`Price_X`, `Price_Y` y `Price_Z`) que pueden afectar el valor del equipo. 
 
-### 2.1. ESTACIONALIDAD
+### c. ESTACIONALIDAD
 
 ### Variación por mes (`Date`)
 
@@ -69,7 +69,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 
 **Conclusion estacionalidad** En los datos de la serie no se observan picos pronunciados ni comportamientos cíclicos recurrentes que evidencien un patrón estacional.
 
-### 2.2. ATIPICOS:
+### c. ATIPICOS:
 ### Atipicos Price_Equipo1 - Arima
 
 <img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/7191e439-b6db-4d89-b2c2-08086659375a" />
@@ -87,7 +87,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 * Los valores atipicos no se eliminan, ya que son pocos, y pueden ser datos mal registrados.
 * En el modelo *Arimax* no se evidencian valores atipicos al usar ese modelo, ya que los valores de los residuos estandarizados permanecen desde lo limites.
 
-### 2.3. Resultados del análisis de los datos y los modelos (Metricas Modelos Arima y Arimax)
+## Resultados del análisis de los datos y los modelos (Metricas Modelos Arima y Arimax)
 
 | Serie | Modelo | N Test | MAE | MSE | RMSE | MAPE (%) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -97,10 +97,10 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | **Price_Equipo2** | ARIMAX  | 261 | 14.54 | 293.61 | 17.13 | 1.48 |
 
 **Conclusiones Metricas**
-* Se identifica que el modelo de Arimax, tiene mejores metricas.
+* Se identifica que el modelo de Arimax, tiene mejores metricas teniendo en cuenta que en este participan los precios de `Price_X`, `Price_Y` y `Price_Z`
 * Haber adicionado las variables `Price_X`, `Price_Y` y `Price_Z` presentaron un mejor efecto en las metricas del modelo.
 
-### 3.  Proyección de costos y horizonte de predicción
+## Proyección de costos y horizonte de predicción
 
 ### === Price_Equipo1 — Resumen mensual (86 días hábiles) ===
 
@@ -110,7 +110,6 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | `2023-10` | 22 | 450.70 | 451.08 | 377.59 | 538.13 | 343.87 | 591.16 |
 | `2023-11` | 22 | 450.36 | 450.44 | 357.56 | 567.34 | 316.47 | 641.16 |
 | `2023-12` | 21 | 450.29 | 450.30 | 342.67 | 591.77 | 296.56 | 683.90 |
-
 
 ### === Price_Equipo2 — Resumen mensual (86 días hábiles) ===
 
@@ -122,30 +121,11 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | `2023-12` | 21 | 929.85 | 930.26 | 715.29 | 1,208.92 | 622.57 | 1,389.17 |
 
 # Futuros ajustes o mejoras
-- Inclir mas proveedores
-- Aliminar los datos con los datos de compras
-- 
-# Apreciaciones y comentarios del caso (opcional)
-
-
-## 4. Resumen ejecutivo
-- **Hallazgo principal:** De acuerdo al enunciado. Se abordaron dos modelos de series de tiempo. El primero modelo un modelo Arima, que no tienen en cuenta las variables exogenas. Y un segundo ejercicio realizado con un modelo Arimax, el cual si contempla las varaibles exogenas.
-- **Señal vs. ruido:** [Indica qué insumos (`Price_X`, `Price_Y`, `Price_Z`) mostraron relación útil y cuáles no].
-- **Impacto práctico:** Con esto se busca que la empresa tengo herramientas más formales para poder realizar la adquisción de herramientas.
-
-# Explicacion del caso:  LISTA
-
-# Supuestos LISTA
-
-# Formas para resolver el caso y la opción tomada en esta prueba. LISTA
-
-# Resultados del análisis de los datos y los modelos. LISTA
-
-# Proyección de costos y horizonte de predicción
-
-# Futuros ajustes o mejoras
+- Ampliar el analisis a mas proveedores, es decir, incorporar datos historicos de otros proveedores para realizar un comparativo de los precios.
+- Incluir los datos de las compras reales. Esto permitira en un futuro tener un valor real del error, y calibrar el modelo.
 
 # Apreciaciones y comentarios del caso (opcional)
+
 ---
 # 2 ARQUITECTURA CLOUD
 
