@@ -22,7 +22,7 @@
 
 | Métrica | Valor |
 | :--- | :--- |
-| **Fecha inicial** | 2010-01-04 |
+| `Fecha inicial` | 2010-01-04 |
 | **Fecha final** | 2023-08-31 |
 | **Total registros** | 3,530 |
 | **Frecuencia efectiva (moda en días)** | 1 |
