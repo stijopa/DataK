@@ -29,10 +29,10 @@
 | **Días hábiles teóricos (Lun–Vie)** | 3,564 |
 | **Diferencia (festivos o huecos)** | 34 |
 
-## 2. Modelo
-El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La primera la uso como base para tener el primer acercamiento. La segunda la uso para ver efecto de desempeño y valor agregado que se puede tener al usar las variables exogenas como `Price_X`, `Price_Y` y `Price_Z`
+## 2. MODELADO
+El problema se abordara con dos modelos de series de tiempo. *Arima* y *Arimax*. La primera la uso como base para tener el primer acercamiento. La segunda la uso para ver efecto de desempeño y valor agregado que se puede tener al usar las variables exogenas como `Price_X`, `Price_Y` y `Price_Z`
 
-### 2.1. Estacionalidad
+### 2.1. ESTACIONALIDAD
 
 ### Variación por mes (`Date`)
 
@@ -61,9 +61,9 @@ El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La 
 | Jueves (3) | -0.011 | -0.051 |
 | Viernes (4) | -0.046 | 0.175 |
 
-** Conclusion estacionalidad** No ven picos grandes o bajos y ciclicos para detener una estacionalidad en los datos historicos.
+**Conclusion estacionalidad** No ven picos grandes o bajos y ciclicos para detener una estacionalidad en los datos historicos.
 
-### 2.2. Atipicos:
+### 2.2. ATIPICOS:
 ### Atipicos Price_Equipo1
 
 <img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/7191e439-b6db-4d89-b2c2-08086659375a" />
