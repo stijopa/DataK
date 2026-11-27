@@ -3,7 +3,7 @@
 
 # *Caso de Negocio* : Gestión de Costos Operativos en un Proyecto de Construcción
 
--
+
 # Hallazgos del modelo de pronóstico: Price_Equipo1 y Price_Equipo2. 
 
 
