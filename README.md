@@ -4,15 +4,15 @@
 # *Caso de Negocio* : Gestión de Costos Operativos en un Proyecto de Construcción
 
 ## *1. Explicacion del caso: Price_Equipo1 y Price_Equipo2.*
-El cliente necesita resolver el problema de pérdidas financieras y sobrecostos al adquirir ciertos equipos, ya que no cuenta con un método práctico y riguroso para realizar una planeación financiera o ejercicios presupuestales confiables, lo que lleva a trabajar con estimaciones alejadas de la realidad. 
+El cliente necesita resolver el problema de pérdidas financieras y sobrecostos al momento de adquirir ciertos equipos, ya que no cuenta con un método práctico y riguroso para realizar la adquisición confiable de estos, y a su vez no poder tener un control presupuestal adecuado. 
 
 ## *Supuestos:*
 Existe un indicio de que los precios de ciertos materiales pueden influir en el costo de adquisición de los equipos. Dado esto, se realizá el análisis  de forma comparativa (con y sin estos componentes `X`, `Y` y `Z`) con el objetivo de contar con mayor evidencia al evaluar el desempeño de los modelos.
 
 ## *Formas para resolver el caso y la opción tomada en esta prueba*
-El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. El primero lo uso como base, para tener el primer acercamiento en los valores que genera el modelo sin inclir las variables (precios de materiales `X`, `Y` y `Z`). El segundo modelo lo uso para ver el efecto de los  materiales de contrucción (`Price_X`, `Price_Y` y `Price_Z`) que pueden afectar o no el valor del equipo.
+El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. El primero (Arima) lo uso como base, para tener el primer acercamiento en los valores que genera el modelo sin inclir las variables (precios de materiales `X`, `Y` y `Z`). El segundo Arimax lo uso para ver el efecto de los  materiales de contrucción (`Price_X`, `Price_Y` y `Price_Z`) que pueden afectar o no el valor del equipo.
 
-A continuación, presento unos items que desarrolle para llegar a mis conclusiones
+A continuación, presento unos items que desarrolle para llegar a mis conclusiones:
 
 ### a. Datos y preprocesamiento
 - **Cobertura:** 3,530 registros diarios hábiles (`2010-01-04` a `2023-08-31`), frente a 3,564 días hábiles teóricos (34 días faltantes por festivos/sin cotización).
