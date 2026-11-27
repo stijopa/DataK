@@ -3,7 +3,16 @@
 ---
 # *Caso de Negocio* : Gestión de Costos Operativos en un Proyecto de Construcción
 
-## 1. Hallazgos del modelo de pronóstico: Price_Equipo1 y Price_Equipo2. 
+## *1. Explicacion del caso: Price_Equipo1 y Price_Equipo2.*
+El cliente necesita resolver el problema de pérdidas financieras y sobrecostos al adquirir ciertos equipos, ya que no cuenta con un método práctico y riguroso para realizar una planeación financiera o ejercicios presupuestales confiables, lo que lleva a trabajar con estimaciones alejadas de la realidad. 
+
+# *Supuestos:*
+Existe un indicio de que los precios de ciertos materiales pueden influir en el costo de adquisición de los equipos. Dato esto, se realizá el análisis  de forma comparativa (con y sin estos componentes) con el fin de contar con mayor evidencia al evaluar el desempeño de los modelos.
+
+# *Formas para resolver el caso y la opción tomada en esta prueba*
+El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. El primero lo uso como base, para tener el primer acercamiento en los valores que genera el modelo sin inclir las variables exogenas (precios de materiales). El segundo modelo lo uso para ver el efecto de las variables exogenas materiales de contrucción (`Price_X`, `Price_Y` y `Price_Z`) que pueden afectar el valor del equipo. 
+
+
 
 ### 1.1. Datos y preprocesamiento
 - **Cobertura:** 3,530 registros diarios hábiles (`2010-01-04` a `2023-08-31`), frente a 3,564 días hábiles teóricos (34 días faltantes por festivos/sin cotización).
@@ -78,7 +87,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 * Los valores atipicos no se eliminan, ya que son pocos, y pueden ser datos mal registrados.
 * En el modelo *Arimax* no se evidencian valores atipicos al usar ese modelo, ya que los valores de los residuos estandarizados permanecen desde lo limites.
 
-### 2.3. Metricas Modelos Arima y Arimax
+### 2.3. Resultados del análisis de los datos y los modelos (Metricas Modelos Arima y Arimax)
 
 | Serie | Modelo | N Test | MAE | MSE | RMSE | MAPE (%) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -91,7 +100,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 * Se identifica que el modelo de Arimax, tiene mejores metricas.
 * Haber adicionado las variables `Price_X`, `Price_Y` y `Price_Z` presentaron un mejor efecto en las metricas del modelo.
 
-### 3. Resultado modelo Arimax Equipo 1 y Equipo 2 con intervaloes de confianza
+### 3.  Proyección de costos y horizonte de predicción
 
 ### === Price_Equipo1 — Resumen mensual (86 días hábiles) ===
 
@@ -112,11 +121,31 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | `2023-11` | 22 | 930.74 | 931.20 | 745.72 | 1,161.87 | 663.22 | 1,306.71 |
 | `2023-12` | 21 | 929.85 | 930.26 | 715.29 | 1,208.92 | 622.57 | 1,389.17 |
 
+# Futuros ajustes o mejoras
+- Inclir mas proveedores
+- Aliminar los datos con los datos de compras
+- 
+# Apreciaciones y comentarios del caso (opcional)
+
+
 ## 4. Resumen ejecutivo
 - **Hallazgo principal:** De acuerdo al enunciado. Se abordaron dos modelos de series de tiempo. El primero modelo un modelo Arima, que no tienen en cuenta las variables exogenas. Y un segundo ejercicio realizado con un modelo Arimax, el cual si contempla las varaibles exogenas.
 - **Señal vs. ruido:** [Indica qué insumos (`Price_X`, `Price_Y`, `Price_Z`) mostraron relación útil y cuáles no].
 - **Impacto práctico:** Con esto se busca que la empresa tengo herramientas más formales para poder realizar la adquisción de herramientas.
 
+# Explicacion del caso:  LISTA
+
+# Supuestos LISTA
+
+# Formas para resolver el caso y la opción tomada en esta prueba. LISTA
+
+# Resultados del análisis de los datos y los modelos. LISTA
+
+# Proyección de costos y horizonte de predicción
+
+# Futuros ajustes o mejoras
+
+# Apreciaciones y comentarios del caso (opcional)
 ---
 # 2 ARQUITECTURA CLOUD
 
