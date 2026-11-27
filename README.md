@@ -1,8 +1,9 @@
 # Por Johan Paez
+---
+
+# *Caso de Negocio*: Gestión de Costos Operativos en un Proyecto de Construcción
 
 ---
-# *Caso de Negocio*: Gestión de Costos Operativos en un Proyecto de Construcción
--------------------------
 # Hallazgos del modelo de pronóstico: Price_Equipo1 y Price_Equipo2. 
 
 
@@ -70,3 +71,7 @@
 - **Hallazgo principal:** De acuerdo al enunciado. Se abordaron dos modelos de series de tiempo. El primero modelo un modelo Arima, que no tienen en cuenta las variables exogenas. Y un segundo ejercicio realizado con un modelo Arimax, el cual si contempla las varaibles exogenas.
 - **Señal vs. ruido:** [Indica qué insumos (`Price_X`, `Price_Y`, `Price_Z`) mostraron relación útil y cuáles no].
 - **Impacto práctico:** Con esto se busca que la empresa tengo herramientas más formales para poder realizar la adquisción de herramientas.
+
+---
+# 2 ARQUITECTURA
+
