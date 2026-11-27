@@ -1,12 +1,9 @@
-# Por Johan Paez
+# Por: Johan Paez
+# Aspirante a cargo: Cientifico de Datos.
 ---
-
 # *Caso de Negocio* : Gestión de Costos Operativos en un Proyecto de Construcción
 
-
 ## 1. Hallazgos del modelo de pronóstico: Price_Equipo1 y Price_Equipo2. 
-
-
 
 ### 1.1. Datos y preprocesamiento
 - **Cobertura:** 3,530 registros diarios hábiles (`2010-01-04` a `2023-08-31`), frente a 3,564 días hábiles teóricos (34 días faltantes por festivos/sin cotización).
