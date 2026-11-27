@@ -4,11 +4,11 @@
 # *Caso de Negocio* : Gestión de Costos Operativos en un Proyecto de Construcción
 
 
-# Hallazgos del modelo de pronóstico: Price_Equipo1 y Price_Equipo2. 
+## 1. Hallazgos del modelo de pronóstico: Price_Equipo1 y Price_Equipo2. 
 
 
 
-## 1. Datos y preprocesamiento
+### 1.1. Datos y preprocesamiento
 - **Cobertura:** 3,530 registros diarios hábiles (`2010-01-04` a `2023-08-31`), frente a 3,564 días hábiles teóricos (34 días faltantes por festivos/sin cotización).
 
 | Serie | Nulos | Nulos (%) | Repetidos | Repetidos (%) |
@@ -29,10 +29,10 @@
 | **Días hábiles teóricos (Lun–Vie)** | 3,564 |
 | **Diferencia (festivos o huecos)** | 34 |
 
-## Modelo
+## 2. Modelo
 El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La primera la uso como base para tener el primer acercamiento. La segunda la uso para ver efecto de desempeño y valor agregado que se puede tener al usar las variables exogenas como `Price_X`, `Price_Y` y `Price_Z`
 
-## 1.2. Atipicos:
+### 2.2. Atipicos:
 ### Atipicos Price_Equipo1
 
 <img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/7191e439-b6db-4d89-b2c2-08086659375a" />
@@ -40,7 +40,7 @@ El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La 
 ### Atipicos Price_Equipo2
 <img width="989" height="290" alt="image" src="https://github.com/user-attachments/assets/a6c679b6-ba0c-436c-98fc-a0752d89aa64" />
 
-## 2. Metricas Modelos Arima y Arimax
+### 2.3. Metricas Modelos Arima y Arimax
 
 | Serie | Modelo | Fecha Estimación | N Test | MAE | MSE | RMSE | MAPE (%) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -49,7 +49,7 @@ El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La 
 | **Price_Equipo2** | ARIMA | `2022-08-31` | 261 | 44.68 | 3,053.34 | 55.26 | 4.63 |
 | **Price_Equipo2** | ARIMAX | `2022-08-31` | 261 | 14.54 | 293.61 | 17.13 | 1.48 |
 
-## 3. Resultado modelo Arimax Equipo 1 y Equipo 2 con intervaloes de confianza
+### 3. Resultado modelo Arimax Equipo 1 y Equipo 2 con intervaloes de confianza
 
 ### === Price_Equipo1 — Resumen mensual (86 días hábiles) ===
 
@@ -70,11 +70,11 @@ El problema se abordara con dos modelos de series de tiempo. Arima y Arimax. La 
 | `2023-11` | 22 | 930.74 | 931.20 | 745.72 | 1,161.87 | 663.22 | 1,306.71 |
 | `2023-12` | 21 | 929.85 | 930.26 | 715.29 | 1,208.92 | 622.57 | 1,389.17 |
 
-## 1. Resumen ejecutivo
+## 4. Resumen ejecutivo
 - **Hallazgo principal:** De acuerdo al enunciado. Se abordaron dos modelos de series de tiempo. El primero modelo un modelo Arima, que no tienen en cuenta las variables exogenas. Y un segundo ejercicio realizado con un modelo Arimax, el cual si contempla las varaibles exogenas.
 - **Señal vs. ruido:** [Indica qué insumos (`Price_X`, `Price_Y`, `Price_Z`) mostraron relación útil y cuáles no].
 - **Impacto práctico:** Con esto se busca que la empresa tengo herramientas más formales para poder realizar la adquisción de herramientas.
 
 ---
-# 2 ARQUITECTURA
+# 2 ARQUITECTURA CLOUD
 
