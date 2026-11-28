@@ -132,3 +132,4 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 ---
 # 2 ARQUITECTURA CLOUD
 
+<img width="1080" height="360" alt="ARQUITECTURA" src="https://github.com/user-attachments/assets/8c7736de-93ed-4eca-9f7d-64a4443b31db" />
