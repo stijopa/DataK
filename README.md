@@ -107,7 +107,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 
 ## Proyección de costos y horizonte de predicción
 
-### === Price_Equipo1 — Resumen mensual (86 días hábiles) ===
+###  Price_Equipo1 — Resumen mensual (86 días hábiles) 
 
 | Mes | Dias_Habiles | Pronostico_Prom | Pronostico_Max | IC80_Inf_Prom | IC80_Sup_Prom | IC95_Inf_Prom | IC95_Sup_Prom |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -116,7 +116,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | `2023-11` | 22 | 450.36 | 450.44 | 357.56 | 567.34 | 316.47 | 641.16 |
 | `2023-12` | 21 | 450.29 | 450.30 | 342.67 | 591.77 | 296.56 | 683.90 |
 
-### === Price_Equipo2 — Resumen mensual (86 días hábiles) ===
+###  Price_Equipo2 — Resumen mensual (86 días hábiles) 
 
 | Mes | Dias_Habiles | Pronostico_Prom | Pronostico_Max | IC80_Inf_Prom | IC80_Sup_Prom | IC95_Inf_Prom | IC95_Sup_Prom |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
