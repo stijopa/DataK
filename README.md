@@ -1,6 +1,7 @@
 # Gestión de Costos Operativos en un Proyecto de Construcción (`Price_Equipo1` y `Price_Equipo2`)
 
 **Autor:** Johan Paez
+
 **Aspirante a rol** Cientifico de Datos.
 
 ---
