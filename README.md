@@ -1,5 +1,7 @@
-# Por: Johan Paez
-# Aspirante a cargo: Cientifico de Datos.
+# Gestión de Costos Operativos en un Proyecto de Construcción (`Price_Equipo1` y `Price_Equipo2`)
+
+**Autor:** Johan Paez
+**Aspirante a rol** Cientifico de Datos.
 ---
 # *Caso de Negocio* : Gestión de Costos Operativos en un Proyecto de Construcción
 
@@ -25,6 +27,7 @@ A continuación, presento unos items que desarrolle para llegar a mis conclusion
 | **Price_Equipo1** | 0 | 0.0% | 1 | 0.03% |
 | **Price_Equipo2** | 0 | 0.0% | 3 | 0.08% |
 
+**Nota de calidad de datos:** `Price_Y` presenta un 55.50% de valores repetidos, lo cual es relevante considerar.
 
 | Métrica | Valor |
 | :--- | :--- |
@@ -67,7 +70,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 | Jueves (3) | -0.011 | -0.051 |
 | Viernes (4) | -0.046 | 0.175 |
 
-**Conclusion estacionalidad** En los datos de la serie no se observan picos pronunciados ni comportamientos cíclicos recurrentes que evidencien un patrón estacional.
+**Conclusion estacionalidad** En los datos de la serie no se observan picos pronunciados ni comportamientos cíclicos recurrentes que evidencien un patrón estacionalidad.
 
 ### c. ATIPICOS:
 ### Atipicos Price_Equipo1 - Arima
@@ -98,7 +101,7 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 
 **Conclusiones Metricas**
 * Se identifica que el modelo de Arimax, tiene mejores metricas teniendo en cuenta que en este participan los precios de `Price_X`, `Price_Y` y `Price_Z`
-* Haber adicionado las variables `Price_X`, `Price_Y` y `Price_Z` presentaron un mejor efecto en las metricas del modelo.
+* Haber adicionado las variables `Price_X`, `Price_Y` y `Price_Z` redijo drásticamente el error porcentual promedio (`MAPE` de **5.54% a 1.63%** en `Price_Equipo1` y de **4.63% a 1.48%** en `Price_Equipo2`) y disminuye fuertemente `RMSE` y `MSE`, limitando errores grandes.
 
 ## Proyección de costos y horizonte de predicción
 
@@ -123,11 +126,9 @@ El problema lo aborde con dos modelos de series de tiempo. *Arima* y *Arimax*. E
 # Futuros ajustes o mejoras
 - Ampliar el analisis a mas proveedores, es decir, incorporar datos historicos de otros proveedores para realizar un comparativo de los precios.
 - Incluir los datos de las compras reales. Esto permitira en un futuro tener un valor real del error, y calibrar el modelo.
-- Recurrir a la nube para implementar la solucion.
-- Implementar MLops para realizar seguimiento a las metricas.
-- Realizar ingesta diaria o en su defecto un delta semanal.
-
-# Apreciaciones y comentarios del caso (opcional)
+- Despliegue en la nube. Llevar el pipeline a una arquitectura cloud escalable y automatizada
+- Implementar MLops y Monitoreo.
+- Automatizar ingestas: Implementar ingestas diarias o deltas semanales sin perder el objetivo diario de los datos. 
 
 ---
 # 2 ARQUITECTURA CLOUD
